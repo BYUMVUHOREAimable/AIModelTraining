@@ -1,7 +1,9 @@
+import utils.session
 import os
 import random
 import shutil
 
+import utils.transport
 def prepare_data(src_folder):
     # Create temporary folders for organizing images and labels if they don’t exist
     images_folder = os.path.join(src_folder, "original_images")
